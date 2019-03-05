@@ -1,0 +1,3 @@
+As an update to the configuration using Arduino and a Raspberry Pi, I removed the Arduino to bypass the serial monitoring because it is not as reliable.  To do this, I needed to get a ADC hat for the Pi and a 5V step up converter because the wind sensor outputs analog signal and uses 9V while the Pi only takes digital input and outputs 5V. 
+
+I have not yet acquired the parts so I haven't tested the code yet. I will update in the next few days when I get the parts and test. 
