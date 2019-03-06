@@ -1,3 +1,3 @@
-After completeing the script, make sure to set the file to an executable file. Use the following command: `chmod +x /path/to/your/script.`.
+After completeing the script, make sure to set the file to an executable file. Use the following command: `chmod +x /path/to/your/script`.
 
 To allow 'nagios' user to read the serial port: run the command `sudo visudo`. Add the line `nagios ALL = NOPASSWD:/path/to/your/script.py`. I recommend putting the plugin with all the others in /usr/local/nagios/libexec. Open /usr/local/nagios/etc/nrpe.cfg and add the line: `[command_name]=/usr/bin/sudo /path/to/your/script.py` Note what you use as command_name as you will need this when configuring Nagios. 
